@@ -969,6 +969,8 @@ const institutionData = {
     levels: {
       anaokulu: { label: 'Anaokulu', icon: '🎨', videos: [
         { title: 'Kalemliğimi Tasarlıyorum', url: 'https://drive.google.com/drive/u/0/folders/1ieHjUvByhThcJw44ccIs0t32_-ft9R2O' },
+        { title: 'Ağaç Notluk', url: 'https://youtu.be/rGpgxDClJH4' },
+        { title: 'Saat Tasarım Etkinliği', url: 'https://youtu.be/rqfEWzBGJFE' },
       ]},
       sinif1:   { label: '1. Sınıf', icon: '1️⃣', videos: [] },
       sinif2:   { label: '2. Sınıf', icon: '2️⃣', videos: [
@@ -992,6 +994,9 @@ const institutionData = {
           { title: 'Saat Etkinliği', url: 'https://drive.google.com/drive/folders/1VX8ZbtZctmYhBvpnH26QcSw7GyzkqxMB' },
         ]},
         katalog: { label: 'Katalog',           icon: '📋', videos: [] },
+        yilbasimumluk: { label: 'Yılbaşı Mumluk', icon: '🎄', videos: [
+          { title: 'Yılbaşı Mumluk', url: 'https://youtu.be/p2LuBhrk9r8' },
+        ]},
       }},
       ilkokul:  { label: 'İlkokul',  icon: '📚', categories: emptyCategories() },
     }
@@ -1008,7 +1013,15 @@ const institutionData = {
     name: 'TAN BALAT OKULLARI',
     password: 'tanbalat2026',
     levels: {
-      anaokulu: { label: 'Anaokulu', icon: '🎨', categories: emptyCategories() },
+      anaokulu: { label: 'Anaokulu', icon: '🎨', categories: {
+        tanitim: { label: 'Tanıtım Videoları', icon: '🎬', videos: [] },
+        egitim:  { label: 'Eğitim Videoları',  icon: '📖', videos: [
+          { title: 'Ağaç Notluk', url: 'https://youtu.be/rGpgxDClJH4' },
+          { title: 'Ekinoks', url: 'https://youtu.be/Ig2PlQhbZK0' },
+          { title: 'Valiz Etkinliği', url: 'https://youtu.be/CjgOJ9K7SDU' },
+        ]},
+        katalog: { label: 'Katalog',           icon: '📋', videos: [] },
+      }},
       ilkokul:  { label: 'İlkokul',  icon: '📚', categories: emptyCategories() },
     }
   },
