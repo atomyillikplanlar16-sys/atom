@@ -967,11 +967,15 @@ const institutionData = {
     name: 'EMİNE ÖRNEK EĞİTİM KURUMLARI',
     password: 'eö2026',
     levels: {
-      anaokulu: { label: 'Anaokulu', icon: '🎨', videos: [
-        { title: 'Kalemliğimi Tasarlıyorum', url: 'https://drive.google.com/drive/u/0/folders/1ieHjUvByhThcJw44ccIs0t32_-ft9R2O' },
-        { title: 'Ağaç Notluk', url: 'https://youtu.be/rGpgxDClJH4' },
-        { title: 'Saat Tasarım Etkinliği', url: 'https://youtu.be/rqfEWzBGJFE' },
-      ]},
+      anaokulu: { label: 'Anaokulu', icon: '🎨', categories: {
+        tanitim: { label: 'Tanıtım Videoları', icon: '🎬', videos: [] },
+        egitim:  { label: 'Eğitim Videoları',  icon: '📖', videos: [
+          { title: 'Kalemliğimi Tasarlıyorum', url: 'https://drive.google.com/drive/u/0/folders/1ieHjUvByhThcJw44ccIs0t32_-ft9R2O' },
+          { title: 'Ağaç Notluk', url: 'https://youtu.be/rGpgxDClJH4' },
+          { title: 'Saat Tasarım Etkinliği', url: 'https://youtu.be/rqfEWzBGJFE' },
+        ]},
+        katalog: { label: 'Katalog',           icon: '📋', videos: [] },
+      }},
       sinif1:   { label: '1. Sınıf', icon: '1️⃣', videos: [] },
       sinif2:   { label: '2. Sınıf', icon: '2️⃣', videos: [
         { title: 'Geometrik Şekiller', url: 'https://drive.google.com/drive/u/1/folders/1cXQql2uI2rxqHtkLICUxBzW4th9NU5XE' },
@@ -992,11 +996,9 @@ const institutionData = {
         egitim:  { label: 'Eğitim Videoları',  icon: '📖', videos: [
           { title: 'Ailemi Tanıyorum', url: 'https://drive.google.com/drive/u/1/folders/16QeIqmx7D-kuARa9B5NxkfmdpI_iTZpU' },
           { title: 'Saat Etkinliği', url: 'https://drive.google.com/drive/folders/1VX8ZbtZctmYhBvpnH26QcSw7GyzkqxMB' },
-        ]},
-        katalog: { label: 'Katalog',           icon: '📋', videos: [] },
-        yilbasimumluk: { label: 'Yılbaşı Mumluk', icon: '🎄', videos: [
           { title: 'Yılbaşı Mumluk', url: 'https://youtu.be/p2LuBhrk9r8' },
         ]},
+        katalog: { label: 'Katalog',           icon: '📋', videos: [] },
       }},
       ilkokul:  { label: 'İlkokul',  icon: '📚', categories: emptyCategories() },
     }
